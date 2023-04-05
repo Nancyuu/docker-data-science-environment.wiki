@@ -12,10 +12,10 @@ Based on well-built framework of Dockerized environemnt for data-science jupyter
 
 ### Procedures
 
-#### Step 1: Docker Image Selection
+##### Step 1: Docker Image Selection
 
 From the website https://jupyter-docker-stacks.readthedocs.io/en/latest/using/selecting.html, I chose jupyter/minimal-notebook Image. This website provides general picture about the Docker Stacks and it is a good source to gain some background knowledge about Docker containers. 
 
-#### Step 2 Fork and Clone a repository
+##### Step 2 Fork and Clone a repository
 
 This project is an extension of Dockerized framework of data-science jupyternotebook on Github. Since Docker container for data-science jupyternotebook includes libraries for data analysis from the Julia, Python, and R communities, it is too complex or big container for people who only need a container contain Python. 
