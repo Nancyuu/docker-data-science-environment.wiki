@@ -1,7 +1,1 @@
-
-
-What is the purpose of the project is
-
-What thing helps 
-
-future myslef
+Hi, I am Nancy Yang. Welcome to my Wiki page!!1
