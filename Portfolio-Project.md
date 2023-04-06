@@ -4,11 +4,11 @@
 
 Date: March 2023
 
-### Purpose
-After working on campus Jupyterhub infrastracture setting up, I decided to apply what I learned from this working experience into a actual small project. Moreover, Docker container for data-science jupyternotebook includes libraries for data analysis from the Julia, Python, and R communities, it is too complex or big container for people who only need a container contain Python. The minimal Jupyter notebook 
+### Background
+After working on campus Jupyterhub infrastracture setting up, I decided to apply what I learned from this working experience into a actual small project. 
 
 ### Context
-Based on well-built framework of Dockerized environemnt for data-science Jupyter notebook, this project include a Docker container for minial Jupyter notebook. This minial jupyter notebook is specifically used for Python programming language. 
+Based on well-built framework of Dockerized environemnt for data-science Jupyter notebook, this project include a Docker container for minial Jupyter notebook. This minial jupyter notebook is specifically used for Python programming language. Moreover, Docker container for data-science jupyternotebook includes libraries for data analysis from the Julia, Python, and R communities, it is too complex or big container for people who only need a container contain Python. 
 
 ### Procedures
 
