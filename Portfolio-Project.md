@@ -26,4 +26,4 @@ This project is an extension of Dockerized framework of data-science jupyternote
 
 ##### Step 3 Create required files
 
-From [environment/README.md](https://github.com/Nancyuu/docker-data-science-environment/blob/main/environment/README.md) in original repository, there are 
+From [environment/README.md](https://github.com/Nancyuu/docker-data-science-environment/blob/main/environment/README.md) in original repository, there are two important file required for Docker continer structure: Dockerfile and compose.yml. To define the basic configuration for the Docker  
