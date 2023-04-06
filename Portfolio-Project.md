@@ -4,7 +4,8 @@
 
 Date: March 2023
 
-![image](https://user-images.githubusercontent.com/98412963/230490445-b3414971-3210-4863-b6ae-1f1b28ea8a2e.png)
+![image](https://user-images.githubusercontent.com/98412963/230491010-49615ddb-40e2-4815-aef4-05be79128856.png)
+[Image from:](https://makeronsite.com/install-jupyter-by-docker.html)
 
 
 ### Background
