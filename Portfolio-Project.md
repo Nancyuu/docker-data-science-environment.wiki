@@ -4,7 +4,7 @@
 
 Date: March 2023
 
-![image](https://user-images.githubusercontent.com/98412963/230491010-49615ddb-40e2-4815-aef4-05be79128856.png)
+![image](https://user-images.githubusercontent.com/98412963/230491010-49615ddb-40e2-4815-aef4-05be79128856.png = 25x25)
 [#image#](https://makeronsite.com/install-jupyter-by-docker.html)
 
 
@@ -20,8 +20,10 @@ This project is founded upon a robust Dockerized environment framework, specific
 
 I opted for the jupyter/minimal-notebook image as detailed on the website https://jupyter-docker-stacks.readthedocs.io/en/latest/using/selecting.html. This online resource presents a comprehensive overview of Docker Stacks, making it an excellent source for acquiring foundational knowledge about Docker containers.
 
-##### Step 2 Clone the Forked repository
+##### Step 2 Clone the Forked repository and Docker installation
 
-This project is an extension of Dockerized framework of data-science jupyternotebook on Github, so it is important to clone the forked repository rather than original repository. When you fork a repository, you create a copy of the original repository but the repository remains on your GitHub account. So, cloning forked repository
+This project is an extension of Dockerized framework of data-science jupyternotebook on Github, so it is important to clone the forked repository rather than original repository. When you fork a repository, you create a copy of the original repository but the repository remains on your GitHub account. So, cloning forked repository will allow people to make edition on repository without change anything on original repository. 
 
-##### Step 3 
+##### Step 3 Create required files
+
+From the Readme.file in original repository, there are 
