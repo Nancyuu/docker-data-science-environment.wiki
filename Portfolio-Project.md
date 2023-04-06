@@ -4,6 +4,9 @@
 
 Date: March 2023
 
+![image](https://user-images.githubusercontent.com/98412963/230490445-b3414971-3210-4863-b6ae-1f1b28ea8a2e.png)
+
+
 ### Background
 Having honed my skills through countless hours of tinkering with the campus Jupyterhub infrastructure, it was only a matter of time before I put my newfound expertise to the test with an actual small project. After all, what better way to solidify one's understanding than with a little good ol' fashioned hands-on experience? Plus, let's be honest, who doesn't love a good challenge? 
 
@@ -18,6 +21,6 @@ I opted for the jupyter/minimal-notebook image as detailed on the website https:
 
 ##### Step 2 Clone the Forked repository
 
-This project is an extension of Dockerized framework of data-science jupyternotebook on Github, so it is important to clone the forked repository rather than original repository. 
+This project is an extension of Dockerized framework of data-science jupyternotebook on Github, so it is important to clone the forked repository rather than original repository. When you fork a repository, you create a copy of the original repository but the repository remains on your GitHub account. So, cloning forked repository
 
 ##### Step 3 
