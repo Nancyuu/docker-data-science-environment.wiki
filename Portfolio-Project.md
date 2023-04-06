@@ -26,4 +26,4 @@ This project is an extension of Dockerized framework of data-science jupyternote
 
 ##### Step 3 Create required files
 
-From the Readme.file in original repository, there are 
+From [environment/README.md](https://github.com/Nancyuu/docker-data-science-environment/blob/main/environment/README.md) in original repository, there are 
