@@ -32,12 +32,12 @@ From [environment/README.md](https://github.com/Nancyuu/docker-data-science-envi
 1. Dockerfile
 > Compared with the Dockerfile in original repository, codes for installing R packages and JupyterLab extensions will be deleted and core stack version will be changed into `minimal-notebook` with the version of 2023-03-09. It is important to know that the minimal-notebook with version of 2023-03-09 is not the newest version of minimal Jupyter notebook. Since the newest version of minimal Jupyter notebook is not fully well-built, the usage of "older" version of minimal Jupyter notebook is a safer choice. 
 
-2.Compose.yml 
+2. Compose.yml 
 > In this file, the `services` will be changed into `minimal-notebook` and make sure the version of Python will be the updated one. Then, we currently map port 8888 in the container to port 10000 on the host machine, but these port numbers can be changed in the future. 
 
 ##### Step 4 Open the Docker and run the codes in terminal
 
-When you are running Docker, your computer fan will start to run and make a loud noise. That's because your computer needs to run a lot of things behind and it is a `normal` situation. Normally, it will take around 10 minutes for computer to stop blowing. If your computer fan running and heating constantly for a very long time, it is better to exit Docker and reopen again. Otherwise, it is also good to look for help in [Tech Help Desk](https://lits.mtholyoke.edu/about-lits/service-desks/technology-help-desk). 
+When you are running Docker, your computer fan will start to run and make a loud noise. That's because your computer needs to run a lot of things behind and it is a "normal" situation. Normally, it will take around 10 minutes for computer to stop blowing. If your computer fan running and heating constantly for a very long time, it is better to exit Docker and reopen again. Otherwise, it is also good to look for help in [Tech Help Desk](https://lits.mtholyoke.edu/about-lits/service-desks/technology-help-desk). 
 
 After opening the Docker, putting following command lines in the terminal: 
 
@@ -45,3 +45,12 @@ After opening the Docker, putting following command lines in the terminal:
 docker compose -f environment/compose.yml build
 docker compose -f environment/compose.yml up -d
 ```  
+YES! YOU DID IT! The container called `minimal-notebook-1` under `environment` will be shown in the Docker and you can access the Jupyterlab through the `Port(s)` number. 
+
+##### Potential issues and solution
+
+* 
+
+![image](https://user-images.githubusercontent.com/98412963/231869233-0ffc4ddc-e60d-452f-931a-8ecb615df29c.png)
+
+
