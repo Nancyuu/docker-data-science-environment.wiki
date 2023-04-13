@@ -37,7 +37,7 @@ From [environment/README.md](https://github.com/Nancyuu/docker-data-science-envi
 
 ##### Step 4 Open the Docker and run the codes in terminal
 
-When you are running Docker, your computer fan will start to run and make a loud noise. That's because your computer needs to run a lot of things behind and it is a "normal" situation. Normally, it will take around 10 minutes for computer to stop blowing. If your computer fan running and heating constantly for a very long time, it is better to exit Docker and reopen again. Otherwise, it is also good to look for help in [Tech Help Desk](https://lits.mtholyoke.edu/about-lits/service-desks/technology-help-desk). 
+When you are running Docker, your computer fan will start to run and make a loud noise. That's because your computer needs to run a lot of things behind and it is a "normal" situation. Normally, it will take around 10 minutes for computer to stop blowing. If your computer fan running and heating constantly for a very long time, it is better to quit Docker and reopen again. Otherwise, it is also good to look for help in [Tech Help Desk](https://lits.mtholyoke.edu/about-lits/service-desks/technology-help-desk). 
 
 After opening the Docker, putting following command lines in the terminal: 
 
@@ -49,8 +49,12 @@ YES! YOU DID IT! The container called `minimal-notebook-1` under `environment` w
 
 ##### Potential issues and solution
 
-* 
+* Error message: `no such file or directory`
+> Before go to Step 4, check if you are in correct directory. If not, you will get this warning message and you should double check the directory. 
+
+* Error message: `failed to solve: rpc error: code = Unknown desc = failed to solve with frontend dockerfile.v0:failed to create LLB definition: dockerfile parse error line 11: unknown instruction: FIX-PERMISSIONS`
+> This warning message appear when there is a typographical error(typo) happened in Dockerfile. You should double check if there is extra space or unexpected letters in the Dockerfile.   
+
 
 ![image](https://user-images.githubusercontent.com/98412963/231869233-0ffc4ddc-e60d-452f-931a-8ecb615df29c.png)
-
 
