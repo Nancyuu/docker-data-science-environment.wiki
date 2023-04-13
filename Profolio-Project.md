@@ -9,7 +9,7 @@ Date: March 2023
 
 
 ### Background
-Having honed my skills through countless hours of tinkering with the campus Jupyterhub infrastructure, it was only a matter of time before I put my newfound expertise to the test with an actual small project. After all, what better way to solidify one's understanding than with a little good ol' fashioned hands-on experience? Plus, let's be honest, who doesn't love a good challenge? 
+Having honed my skills through countless hours of working with Professor Ben, Abby, Sahra. the campus Jupyterhub infrastructure, it was only a matter of time before I put my newfound expertise to the test with an actual small project. After all, what better way to solidify one's understanding than with a little good ol' fashioned hands-on experience? Plus, let's be honest, who doesn't love a good challenge? 
 
 ### Context
 This project is founded upon a robust Dockerized environment framework, specifically designed for data science Jupyter notebooks. Included within the framework is a Docker container for a minimal Jupyter notebook, tailored to only support the Python programming language. Additionally, the data science Jupyter notebook Docker container encompasses data analysis libraries from the Julia, Python, and R communities. For users who require solely a Python environment, the comprehensive nature of this container may prove overly complex or unwieldy.
