@@ -1,0 +1,29 @@
+# **Construction of Minimal Jupyternotebook Docker Container**
+***
+
+
+Date: March 2023
+
+![image](https://user-images.githubusercontent.com/98412963/230491010-49615ddb-40e2-4815-aef4-05be79128856.png)
+[#image#](https://makeronsite.com/install-jupyter-by-docker.html)
+
+
+### Background
+Having honed my skills through countless hours of tinkering with the campus Jupyterhub infrastructure, it was only a matter of time before I put my newfound expertise to the test with an actual small project. After all, what better way to solidify one's understanding than with a little good ol' fashioned hands-on experience? Plus, let's be honest, who doesn't love a good challenge? 
+
+### Context
+This project is founded upon a robust Dockerized environment framework, specifically designed for data science Jupyter notebooks. Included within the framework is a Docker container for a minimal Jupyter notebook, tailored to only support the Python programming language. Additionally, the data science Jupyter notebook Docker container encompasses data analysis libraries from the Julia, Python, and R communities. For users who require solely a Python environment, the comprehensive nature of this container may prove overly complex or unwieldy.
+
+### Procedures
+
+##### Step 1: Docker Image Selection
+
+I opted for the jupyter/minimal-notebook image as detailed on the website https://jupyter-docker-stacks.readthedocs.io/en/latest/using/selecting.html. This online resource presents a comprehensive overview of Docker Stacks, making it an excellent source for acquiring foundational knowledge about Docker containers.
+
+##### Step 2 Clone the Forked repository and Docker installation
+
+This project is an extension of Dockerized framework of data-science jupyternotebook on Github, so it is important to clone the forked repository rather than original repository. When you fork a repository, you create a copy of the original repository but the repository remains on your GitHub account. So, cloning forked repository will allow people to make edition on repository without change anything on original repository. 
+
+##### Step 3 Create required files
+
+From [environment/README.md](https://github.com/Nancyuu/docker-data-science-environment/blob/main/environment/README.md) in original repository, there are two important file required for Docker continer structure: Dockerfile and compose.yml. To define the basic configuration for the Docker  
