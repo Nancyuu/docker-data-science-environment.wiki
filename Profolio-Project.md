@@ -19,7 +19,7 @@ This portfolio project was crafted with the care and precision, utilizing a robu
 
 ##### Step 1: Docker Image Selection
 
-I opted for the jupyter/minimal-notebook image as detailed on the website https://jupyter-docker-stacks.readthedocs.io/en/latest/using/selecting.html. This online resource presents a comprehensive overview of Docker Stacks, making it an excellent source for acquiring foundational knowledge about Docker containers.
+I opted for the jupyter/minimal-notebook image as detailed on the [website](https://jupyter-docker-stacks.readthedocs.io/en/latest/using/selecting.html). This online resource presents a comprehensive overview of Docker Stacks, making it an excellent source for acquiring foundational knowledge about Docker containers.
 
 ##### Step 2 Clone the Forked repository and Docker installation
 
