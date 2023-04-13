@@ -9,7 +9,8 @@ Date: March 2023
 
 
 ### Background
-Having honed my skills through countless hours of working with Professor Ben, Abby, Sahra. the campus Jupyterhub infrastructure, it was only a matter of time before I put my newfound expertise to the test with an actual small project. After all, what better way to solidify one's understanding than with a little good ol' fashioned hands-on experience? Plus, let's be honest, who doesn't love a good challenge? 
+What better way to cement one's understanding than with a good ol' hands-on experience? Let's face it, who doesn't love a challenge? With the guidance of Professor [Gebre-Medhin](https://www.mtholyoke.edu/directory/faculty-staff/benjamin-gebre-medhin) from the Department of Sociology and Anthropology,as well as the support of[Abby](https://lits.mtholyoke.edu/about-lits/staff/abby-drury) and Sarah(https://lits.mtholyoke.edu/about-lits/staff/sarah-oelker) from the [Educational Technology department in LITS](https://lits.mtholyoke.edu/about-lits/departments/research-instructional-support/educational-technology), I have honed my skills through countless hours of tinkering with the construction of campus Jupyterhub infrastructure. And now, it's time to put my newfound expertise to the test with an actual small project. Because let's be real, there's nothing like a little trial by fire to really solidify one's knowledge!
+
 
 ### Context
 This project is founded upon a robust Dockerized environment framework, specifically designed for data science Jupyter notebooks. Included within the framework is a Docker container for a minimal Jupyter notebook, tailored to only support the Python programming language. Additionally, the data science Jupyter notebook Docker container encompasses data analysis libraries from the Julia, Python, and R communities. For users who require solely a Python environment, the comprehensive nature of this container may prove overly complex or unwieldy.
