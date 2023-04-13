@@ -23,11 +23,25 @@ I opted for the jupyter/minimal-notebook image as detailed on the [website](http
 
 ##### Step 2 Clone the Forked repository and Docker installation
 
-This project is an extension of Dockerized framework of data-science jupyternotebook on Github, so it is important to clone the forked repository rather than original repository. When you fork a repository, you create a copy of the original repository but the repository remains on your GitHub account. So, cloning forked repository will allow people to make edition on repository without change anything on original repository. 
+This project is an extension of Dockerized framework of data-science jupyternotebook on Github, so it is important to clone the forked repository rather than original repository. When you fork a repository, you create a copy of the original repository but the repository remains on your GitHub account. So, cloning forked repository will allow people to make edition on repository without change anything on original repository. In the end, it is also important to install Docker from the [website](https://www.docker.com/) and make sure it is updated version.  
 
-##### Step 3 Create required files
+##### Step 3 Create required files 
 
 From [environment/README.md](https://github.com/Nancyuu/docker-data-science-environment/blob/main/environment/README.md) in original repository, there are two important file required for Docker continer structure: Dockerfile and compose.yml. 
 
 1. Dockerfile
-> Compared with the Dockerfile in original repository, codes for installing R packages and JupyterLab extensions will be deleted and core stack version will be changed into `minimal-notebook` with the version of 2023-03-09. It is important to know that the minimal-notebook with version of 2023-03-09 is not the newest version of minimal Jupyter notebook. Since the newest version of minimal Jupyter notebook is not fully well-built, the usage of "older" version of minimal Jupyter notebook will be a safe choice. 
+> Compared with the Dockerfile in original repository, codes for installing R packages and JupyterLab extensions will be deleted and core stack version will be changed into `minimal-notebook` with the version of 2023-03-09. It is important to know that the minimal-notebook with version of 2023-03-09 is not the newest version of minimal Jupyter notebook. Since the newest version of minimal Jupyter notebook is not fully well-built, the usage of "older" version of minimal Jupyter notebook is a safer choice. 
+
+2.Compose.yml 
+> In this file, the `services` will be changed into `minimal-notebook` and make sure the version of Python will be the updated one. Then, we currently map port 8888 in the container to port 10000 on the host machine, but these port numbers can be changed in the future. 
+
+##### Step 4 Open the Docker and run the codes in terminal
+
+When you are running Docker, your computer fan will start to run and make a loud noise. That's because your computer needs to run a lot of things behind and it is a `normal` situation. Normally, it will take around 10 minutes for computer to stop blowing. If your computer fan running and heating constantly for a very long time, it is better to exit Docker and reopen again. Otherwise, it is also good to look for help in [Tech Help Desk](https://lits.mtholyoke.edu/about-lits/service-desks/technology-help-desk). 
+
+After opening the Docker, putting following command lines in the terminal: 
+
+```bash
+docker compose -f environment/compose.yml build
+docker compose -f environment/compose.yml up -d
+```  
