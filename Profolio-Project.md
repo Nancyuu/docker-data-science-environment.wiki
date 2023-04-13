@@ -13,7 +13,7 @@ What better way to cement one's understanding than with a good ol' hands-on expe
 
 
 ### Introduction
-This [portfolio project](https://github.com/mtholyoke/Nancyuu/docker-data-science-environment/minimal-notebook_Nancy) was crafted with the care and precision, utilizing a robust Dockerized [environment framework](https://github.com/mtholyoke/docker-data-science-environment) specifically designed for data science Jupyter notebooks. This environment has been carefully curated to support only the Python programming language, ensuring minimal clutter and maximum efficiency. While the data science Jupyter notebook Docker container is a veritable smorgasbord of data analysis libraries from the Julia, Python, and R communities, its comprehensive nature may prove too heavy-handed for users who prefer a lean and mean Python-only environment.
+This [portfolio project](https://github.com/mtholyoke/docker-data-science-environment/minimal-notebook_Nancy) was crafted with the care and precision, utilizing a robust Dockerized [environment framework](https://github.com/mtholyoke/docker-data-science-environment) specifically designed for data science Jupyter notebooks. This environment has been carefully curated to support only the Python programming language, ensuring minimal clutter and maximum efficiency. While the data science Jupyter notebook Docker container is a veritable smorgasbord of data analysis libraries from the Julia, Python, and R communities, its comprehensive nature may prove too heavy-handed for users who prefer a lean and mean Python-only environment.
 
 ### Procedures
 
