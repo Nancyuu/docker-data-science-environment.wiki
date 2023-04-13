@@ -27,4 +27,7 @@ This project is an extension of Dockerized framework of data-science jupyternote
 
 ##### Step 3 Create required files
 
-From [environment/README.md](https://github.com/Nancyuu/docker-data-science-environment/blob/main/environment/README.md) in original repository, there are two important file required for Docker continer structure: Dockerfile and compose.yml. To define the basic configuration for the Docker  
+From [environment/README.md](https://github.com/Nancyuu/docker-data-science-environment/blob/main/environment/README.md) in original repository, there are two important file required for Docker continer structure: Dockerfile and compose.yml. 
+
+> Dockerfile
+> > Compared with the Dockerfile in original repository, codes for installing R packages and JupyterLab extensions will be deleted and core stack version will be changed into `minimal-notebook` with the version of 2023-03-09. It is important to know that the minimal-notebook with version of 2023-03-09 is not the newest version of minimal Jupyter notebook. Since the newest version of minimal Jupyter notebook is not fully well-built, the usage of "older" version of minimal Jupyter notebook will be a safe choice. 
