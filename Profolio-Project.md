@@ -13,7 +13,7 @@ What better way to cement one's understanding than with a good ol' hands-on expe
 
 
 ### Introduction
-This project is created upon a robust Dockerized environment framework for data scinece Jupyter notebook. This project is specifically designed for minimal Jupyter notebooks. Included within the framework is a Docker container tailored to only support the Python programming language. Additionally, the data science Jupyter notebook Docker container encompasses data analysis libraries from the Julia, Python, and R communities. For users who require solely a Python environment, the comprehensive nature of this container may prove overly complex or unwieldy.
+This portfolio project was crafted with the care and precision, utilizing a robust Dockerized [environment framework](https://github.com/mtholyoke/docker-data-science-environment) specifically designed for data science Jupyter notebooks. This environment has been carefully curated to support only the Python programming language, ensuring minimal clutter and maximum efficiency. While the data science Jupyter notebook Docker container is a veritable smorgasbord of data analysis libraries from the Julia, Python, and R communities, its comprehensive nature may prove too heavy-handed for users who prefer a lean and mean Python-only environment.
 
 ### Procedures
 
