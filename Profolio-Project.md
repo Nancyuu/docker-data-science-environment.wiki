@@ -47,7 +47,7 @@ docker compose -f environment/compose.yml up -d
 ```  
 YES! YOU DID IT! The container called `minimal-notebook-1` under `environment` will be shown in the Docker and you can access the Jupyterlab through the `Port(s)` number. 
 
-##### Potential issues and solution
+### Potential issues and solution
 
 * Error message: `no such file or directory`
 > Before go to Step 4, check if you are in correct directory. If not, you will get this warning message and you should double check the directory. 
