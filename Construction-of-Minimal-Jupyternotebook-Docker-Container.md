@@ -1,6 +1,3 @@
-# **Construction of Minimal Jupyternotebook Docker Container**
-***
-
 
 Date: March 2023
 
