@@ -53,6 +53,8 @@ YES! YOU DID IT! The container called `minimal-notebook-1` under `environment` w
 > This warning message appear when there is a typographical error(typo) happened in Dockerfile. You should double check if there is extra space or unexpected letters in the Dockerfile.   
 
 
+
+To learn more about my other projects, please check up ![my website](https://nancyuu.github.io/)
 ![image](https://user-images.githubusercontent.com/98412963/231869233-0ffc4ddc-e60d-452f-931a-8ecb615df29c.png)
 
 
